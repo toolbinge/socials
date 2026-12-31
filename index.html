@@ -1,1119 +1,252 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Toolbinge - Exclusive Content Creator</title>
-    <meta name="description" content="Follow Toolbinge for exclusive content on X, OnlyFans, and Just For Fans. Stay updated with the latest from Toolbinge.">
-    <meta name="keywords" content="Toolbinge, exclusive content, OnlyFans, Just For Fans, social media, gay porn, outdoor sex, public sex, public stroking, public wank, outdoor wank, gay public cruising, jacking off in public, public masturbation, gay public exhibition, exhibitionist, public nudity, public cum, sniffies.com, sniffies, twink, twunk, caught in public, public exhib, ">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://toolbinge.com/">
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GSMY04W1Z4"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-GSMY04W1Z4');
-    </script>
-    <style>
-        body {
-            background-color: #171717;
-            color: #be5900;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            margin: 0;
-            padding: 0;
-        }
-
-        .container {
-            margin: 0 auto;
-            width: 80%;
-            padding: 20px;
-        }
-
-        .image-link {
-            display: inline-block;
-            width: 150px;
-            height: 150px;
-            background-color: #000000;
-            margin: 15px;
-            overflow: hidden;
-            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
-        }
-
-        .image-link a {
-            display: block;
-            width: 100%;
-            height: 100%;
-            text-decoration: none;
-            color: #000000;
-        }
-
-        .image-link img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.3s ease-in-out;
-        }
-
-        .image-link:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        .image-link:hover img {
-            transform: scale(1.1);
-        }
-
-        h1 {
-            font-size: 44px;
-        }
-
-        p {
-            font-size: 16px;
-            line-height: 1.6;
-            max-width: 600px;
-            margin: 20px auto;
-        }
-
-        h2 {
-            font-size: 28px;
-            margin-top: 40px;
-        }
-
-        .share-button {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            background-color: #be5900;
-            color: #171717;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 25px;
-            cursor: pointer;
-            font-size: 16px;
-            transition: background-color 0.3s, transform 0.3s;
-            z-index: 1000;
-        }
-
-        .share-button:hover {
-            background-color: #a04b00;
-            transform: scale(1.05);
-        }
-
-        .share-modal {
-            display: none;
-            position: fixed;
-            z-index: 1001;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0,0,0,0.4);
-        }
-
-        .share-modal-content {
-            background-color: #171717;
-            margin: 15% auto;
-            padding: 20px;
-            border: 1px solid #be5900;
-            width: 300px;
-            border-radius: 10px;
-        }
-
-        .share-option {
-            display: block;
-            width: 100%;
-            padding: 10px;
-            margin-bottom: 10px;
-            background-color: #be5900;
-            color: #171717;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            transition: background-color 0.3s;
-        }
-
-        .share-option:hover {
-            background-color: #a04b00;
-        }
-
-        .close {
-            color: #be5900;
-            float: right;
-            font-size: 28px;
-            font-weight: bold;
-            cursor: pointer;
-        }
-
-        .close:hover {
-            color: #a04b00;
-        }
-
-        .chat-bubble {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            width: 60px;
-            height: 60px;
-            border-radius: 50%;
-            background-color: #be5900;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            cursor: pointer;
-            z-index: 1000;
-            overflow: hidden;
-        }
-
-        .chat-bubble img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: center;
-            transform: scale(1.01);
-        }
-
-        .chat-preview {
-            position: fixed;
-            bottom: 90px;
-            right: 20px;
-            background-color: #000000;
-            color: #be5900;
-            padding: 10px;
-            border-radius: 10px;
-            max-width: 200px;
-            display: none;
-        }
-
-        .chatbox {
-            display: none;
-            width: 320px;
-            height: 400px;
-            border: 2px solid #be5900;
-            padding: 10px 10px 10px 20px;
-            background-color: #000000;
-            color: #be5900;
-            position: fixed;
-            bottom: 90px;
-            right: 20px;
-            border-radius: 10px;
-            flex-direction: column;
-            z-index: 1000;
-            text-align: left;
-            font-weight: bold;
-        }
-
-        #messages {
-            flex-grow: 1;
-            overflow-y: scroll;
-            margin-bottom: 10px;
-            display: flex;
-            flex-direction: column;
-            padding-right: 10px;
-            scrollbar-width: thin;
-            scrollbar-color: #be5900 #171717;
-            -ms-overflow-style: scrollbar;
-        }
-
-        #messages::-webkit-scrollbar {
-            width: 10px;
-            background-color: #171717;
-        }
-
-        #messages::-webkit-scrollbar-thumb {
-            background-color: #be5900;
-            border-radius: 5px;
-            border: 2px solid #171717;
-        }
-
-        #messages::-webkit-scrollbar-thumb:hover {
-            background-color: #a04b00;
-        }
-
-        #messages::-webkit-scrollbar-track {
-            background-color: #171717;
-            border-radius: 5px;
-        }
-
-        #messages div {
-            margin-bottom: 10px;
-            max-width: 90%;
-        }
-
-        #messages .user-message {
-            align-self: flex-end;
-            background-color: #a04b00;
-            color: #171717;
-            padding: 5px 10px;
-            border-radius: 10px;
-        }
-
-        #messages .bot-message {
-            align-self: flex-start;
-            background-color: #171717;
-            padding: 5px 10px;
-            border-radius: 10px;
-        }
-
-        #options {
-            display: flex;
-            flex-direction: column;
-        }
-
-        #options button {
-            width: 100%;
-            padding: 10px;
-            margin-top: 5px;
-            background-color: #171717;
-            color: #be5900;
-            border: 1px solid #be5900;
-            border-radius: 5px;
-            cursor: pointer;
-            transition: background-color 0.3s;
-            text-align: left;
-        }
-
-        #options button:hover {
-            background-color: #2a2a2a;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toolbinge | Official X, OnlyFans &amp; JustForFans Links</title>
+  <meta name="description" content="Find Toolbinge’s official profiles. Follow me on X for previews, join OnlyFans for personal updates or find my exhibition videos on JustForFans. Adults 18+ only.">
+  <meta name="rating" content="adult">
+  <meta name="theme-color" content="#101010">
+  <link rel="canonical" href="https://toolbinge.com/">
+  <link rel="icon" href="site_logo-32x32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="site_logo-180x180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Toolbinge">
+  <meta property="og:title" content="Toolbinge | Official links · 18+">
+  <meta property="og:description" content="Follow me on X or join me on OnlyFans and JustForFans.">
+  <meta property="og:url" content="https://toolbinge.com/">
+  <meta property="og:image" content="https://toolbinge.com/chat-icon.png">
+  <meta property="og:image:alt" content="Toolbinge profile photo">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@Toolbinge">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ProfilePage",
+    "url":"https://toolbinge.com/",
+    "mainEntity":{
+      "@type":"Person",
+      "name":"Toolbinge",
+      "url":"https://toolbinge.com/",
+      "image":"https://toolbinge.com/chat-icon.png",
+      "sameAs":["https://x.com/Toolbinge","https://onlyfans.com/toolbinge","https://justfor.fans/Toolbinge","https://www.instagram.com/xtoolbingex"]
+    }
+  }
+  </script>
+  <style>
+    :root{color-scheme:dark;--ink:#101010;--hot:#ff762f;--line:#353535;--soft:#bebdbb}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--ink);color:#faf8f3;font:16px/1.5 Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}
+    button,summary{cursor:pointer}
+    button{font:inherit;color:inherit}
+    svg{display:block;flex:none}
+    :focus-visible{outline:3px solid var(--hot);outline-offset:4px}
+    .wrap{width:min(92%,840px);margin:auto}
+    .micro{font:700 12px/1.4 'Courier New',monospace;text-transform:uppercase;letter-spacing:.11em}
+    header,footer,.identity,.share,footer a,.eyebrow,.action{display:flex;align-items:center}
+    header,footer{justify-content:space-between}
+    header{padding:21px 0;border-bottom:1px solid var(--line)}
+    .identity{gap:10px;letter-spacing:.08em;font-size:14px}
+    .share{gap:9px;border:1px solid #535353;background:#1b1b1b;padding:10px 17px;border-radius:28px;font-weight:600;font-size:14px;min-height:44px}
+    .share[hidden]{display:none}
+    .share:hover{border-color:var(--hot)}
+    .hero{position:relative;isolation:isolate;min-height:310px;display:grid;grid-template-columns:minmax(0,1fr);align-content:center;padding:54px 0 50px}
+    .portrait{position:absolute;inset:0 0 0 auto;width:55%;z-index:-1;overflow:hidden;background:#ff792f;mask-image:linear-gradient(90deg,transparent,#000 43%,#000 88%,transparent),linear-gradient(transparent,#000 16%,#000 75%,transparent);mask-composite:intersect}
+    .portrait img{position:absolute;width:126%;height:auto;min-height:100%;object-fit:cover;top:49%;left:50%;transform:translate(-50%,-50%);filter:grayscale(1) contrast(1.6) brightness(.92);mix-blend-mode:multiply}
+    .portrait:after{content:"";position:absolute;inset:0;background:radial-gradient(#11090088 .8px,transparent 1px) 0 0/3px 3px,linear-gradient(95deg,#101010 2%,transparent 68%)}
+    .eyebrow{color:var(--hot);gap:12px}
+    .eyebrow:before{content:"";width:32px;height:2px;background:currentColor}
+    h1{margin:20px 0 16px;width:73%;position:relative;filter:drop-shadow(0 3px 12px #0004)}
+    h1 svg{width:100%;height:auto}
+    .sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+    .intro{margin:0;color:#e1dfdb;font-size:18px;line-height:1.5;max-width:400px;text-wrap:balance}
+    nav{display:grid;gap:12px}
+    .destination{display:flex;gap:20px;align-items:center;padding:19px 24px 19px 19px;background:#1b1b1b;border:1px solid #373737;border-radius:17px;transition:background .18s,border-color .18s}
+    .logo{width:64px;aspect-ratio:1;flex:none;display:grid;place-items:center;background:#020202;border-radius:14px}
+    .logo img{display:block;aspect-ratio:1;object-fit:contain}
+    .logo svg{width:50%}
+    .of{background:#00aff0}
+    .of img{width:82%;filter:brightness(2)}
+    .jff{background:#c42e49}
+    .jff img{width:72%;mix-blend-mode:screen}
+    .name{display:block;font-size:24px;line-height:1.2;letter-spacing:-.04em}
+    .description{display:block;margin-top:4px;color:var(--soft);font-size:15px}
+    .action{gap:12px;margin-left:auto;font-weight:600;font-size:14px;white-space:nowrap}
+    .action svg{color:var(--hot);transition:transform .18s}
+    .destination:is(:hover,:focus-visible){background:#24211f;border-color:var(--hot)}
+    .destination:is(:hover,:focus-visible) .action svg{transform:translate(2px,-2px)}
+    .questions{margin-top:24px}
+    details{border-bottom:1px solid var(--line)}
+    summary{display:flex;align-items:center;justify-content:space-between;gap:20px;font-weight:600;padding:20px 2px;list-style:none}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:'+';font:24px/1 monospace;color:var(--hot)}
+    details[open] summary:after{content:'−'}
+    details a{color:#ff985f;text-decoration:underline;text-underline-offset:3px}
+    details p{color:var(--soft);max-width:68ch;margin:0 2px 20px}
+    footer{margin:16px auto 30px;gap:14px;flex-wrap:wrap;color:#adaba9;font-size:14px}
+    footer a{gap:8px;min-height:44px}
+    footer a:hover,summary:hover{color:var(--hot)}
+    #notice{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);padding:10px 20px;color:#121212;background:white;border-radius:25px;text-align:center;white-space:nowrap}
+    #notice:empty{display:none}
+    @media(max-width:740px){
+      .wrap{width:91%}
+      .hero{min-height:clamp(215px,44vw,300px);padding:38px 0}
+      .intro{font-size:16px;max-width:58%}
+      .destination{gap:15px;padding:16px}
+      .logo{width:55px}
+      .name{font-size:21px}
+      .action span{display:none}
+      .description{font-size:14px}
+    }
+    @media(max-width:520px){
+      header{padding:12px 0}
+      .identity{font-size:12px;gap:7px}
+      .share{font-size:13px;padding:8px 13px}
+      .hero{padding:34px 0 28px}
+      .portrait{width:62%;right:-4%;mask-image:linear-gradient(90deg,transparent,#000 50%,#000 85%,transparent),linear-gradient(transparent,#000 10%,#000 68%,transparent)}
+      .portrait img{width:139%}
+      .eyebrow{font-size:10px;gap:7px}
+      .eyebrow:before{width:18px}
+      h1{width:89%;margin:16px 0}
+      .intro{font-size:15px;max-width:80%;text-shadow:0 1px 4px #000}
+      nav{gap:10px}
+      .destination{padding:16px 13px;gap:13px;border-radius:14px}
+      .logo{width:48px;border-radius:11px}
+      .name{font-size:20px}
+      .description{font-size:13px;line-height:1.4}
+      .action svg{width:20px}
+      .questions{margin-top:12px}
+      summary,details p{font-size:15px}
+      footer{font-size:12px;gap:6px}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
 </head>
 <body>
-    <button id="shareButton" class="share-button">Share</button>
-    <div class="container">
-        <h1>Toolbinge</h1>
-        <div class="image-link">
-            <a href="https://x.com/Toolbinge" target="_blank">
-                <img src="X_icon_2.svg.png" alt="X">
-            </a>
-        </div>
-        <div class="image-link">
-            <a href="https://www.instagram.com/xtoolbingex" target="_blank">
-                <img src="Instagram_logo.png" alt="Instagram">
-            </a>
-        </div>
-        <div class="image-link">
-            <a href="https://onlyfans.com/toolbinge" target="_blank">
-                <img src="OF.png" alt="Only Fans">
-            </a>
-        </div>
-        <div class="image-link">
-            <a href="https://justfor.fans/Toolbinge" target="_blank">
-                <img src="JFF.jpg" alt="Just For Fans">
-            </a>
-        </div>
-        <p>Welcome to my content tree. I am Toolbinge, a content creator in the horny world of public exhibition and gay public cruising. Follow me on the social media's to stay updated with my latest big cock public shenanigans and twink porn.</p>
-        <p>I share exclusive content on platforms like X, OnlyFans, and Just For Fans. Check out my profiles and subscribe for more!</p>
-        <p>On my OnlyFans, you'll find exclusive behind-the-scenes content, personal updates, and more. My Just For Fans profile offers special content for my most dedicated followers.</p>
-        <p>This website is still a work in progress. If you have any feedback about anything that's broken (I know the chatbot is broken haha) or suggestions on aesthetics or features, please message me on X. That would be the best way to reach me. Thanks again.</p>
-        <h2>Connect with Toolbinge</h2>
-    </div>
-    
-    <!-- Start of HubSpot Embed Code -->
-    <script type="text/javascript" id="hs-script-loader" async defer src="//js-na1.hs-scripts.com/46681455.js"></script>
-    <!-- End of HubSpot Embed Code -->
-    
-    <!-- Chat Bubble -->
-    <div class="chat-bubble" id="chatBubble">
-        <img src="chat-icon.png" alt="Chat">
-    </div>
-
-    <!-- Chat Preview -->
-    <div class="chat-preview" id="chatPreview">Hey Sexy!</div>
-
-    <!-- Chatbot Interface -->
-    <div class="chatbox" id="chatbox">
-        <div id="messages"></div>
-        <div id="options"></div>
-    </div>
-
-	
-	<!-- Firebase SDK -->
-<script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-app.js";
-  import { getDatabase, ref, set, increment } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-database.js";
-  import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-analytics.js";
-
-  const firebaseConfig = {
-    apiKey: "AIzaSyDqxLlCOORTmcxCdKtou4zKJudQRs8zTZg",
-    authDomain: "toolbinge-log.firebaseapp.com",
-    projectId: "toolbinge-log",
-    storageBucket: "toolbinge-log.appspot.com",
-    messagingSenderId: "850284736934",
-    appId: "1:850284736934:web:1615930d17979b23c39f67",
-    measurementId: "G-KBX7C0XS8E"
-  };
-
-  // Initialize Firebase
-  const app = initializeApp(firebaseConfig);
-  const analytics = getAnalytics(app);
-  const database = getDatabase(app);
-
-  document.addEventListener('DOMContentLoaded', function() {
-    const chatBubble = document.getElementById('chatBubble');
-    const chatPreview = document.getElementById('chatPreview');
-    const chatbox = document.getElementById('chatbox');
-    const messages = document.getElementById('messages');
-    const options = document.getElementById('options');
-    let currentStep = 'start';
-    let userSelections = [];
-    let isChatOpen = false;
-    let isChatOpened = false;
-
-    const questionKeyMap = {
-      "What type of content makes you cum the hardest?": "What_type_of_content_makes_you_cum_the_hardest",
-      "What kind of public fun turns you on the most?": "What_kind_of_public_fun_turns_you_on_the_most",
-      "What aspect of throat fucking excites you?": "What_aspect_of_throat_fucking_excites_you",
-      "What's your favorite part of bareback action?": "What's_your_favorite_part_of_bareback_action",
-      "Where do you prefer to see cumshots?": "Where_do_you_prefer_to_see_cumshots",
-      "What natural setting gets you most excited?": "What_natural_setting_gets_you_most_excited",
-      "What crowded place turns you on the most?": "What_crowded_place_turns_you_on_the_most",
-      "Which form of public transport excites you most?": "Which_form_of_public_transport_excites_you_most",
-      "What's your favorite beach activity?": "What's_your_favorite_beach_activity",
-      "What's your preferred video length?": "What's_your_preferred_video_length",
-      "How often do you use X?": "How_often_do_you_use_X",
-      "Where do you prefer to watch content?": "Where_do_you_prefer_to_watch_content"
-    };
-
-    const answerKeyMap = {
-      "Public fun": "Public_fun",
-      "Throat fuck": "Throat_fuck",
-      "Bareback": "Bareback",
-      "Cumshots": "Cumshots",
-      "Nature": "Nature",
-      "Crowds": "Crowds",
-      "Public transport": "Public_transport",
-      "Beaches": "Beaches",
-      "Gagging sounds": "Gagging_sounds",
-      "Deepthroat": "Deepthroat",
-      "Face fucking": "Face_fucking",
-      "Throat bulge": "Throat_bulge",
-      "Raw feeling": "Raw_feeling",
-      "Creampies": "Creampies",
-      "Breeding": "Breeding",
-      "Seed swapping": "Seed_swapping",
-      "Face": "Face",
-      "Chest": "Chest",
-      "Ass": "Ass",
-      "Mouth": "Mouth",
-      "Forests": "Forests",
-      "Mountains": "Mountains",
-      "Rivers/Lakes": "Rivers_Lakes",
-      "Fields": "Fields",
-      "Clubs": "Clubs",
-      "Parks": "Parks",
-      "Sporting events": "Sporting_events",
-      "Bus": "Bus",
-      "Train": "Train",
-      "Subway": "Subway",
-      "Airplane": "Airplane",
-      "Sunbathing nude": "Sunbathing_nude",
-      "Skinny dipping": "Skinny_dipping",
-      "Cruising": "Cruising",
-      "Beach sex": "Beach_sex",
-      "Short clips (1-3 mins)": "Short_clips_1_3_mins",
-      "Medium (5-10 mins)": "Medium_5_10_mins",
-      "Long (15+ mins)": "Long_15_mins",
-      "Full scenes (30+ mins)": "Full_scenes_30_mins",
-      "Daily": "Daily",
-      "A few times a week": "A_few_times_a_week",
-      "Weekly": "Weekly",
-      "Less often": "Less_often",
-      "OnlyFans": "OnlyFans",
-      "JustForFans": "JustForFans",
-      "Twitter/X": "Twitter_X",
-      "Tube sites": "Tube_sites"
-    };
-
-    const conversationFlow = {
-      start: {
-        question: "What type of content makes you cum the hardest?",
-        answers: [
-          { text: "Public fun", next: "public_fun" },
-          { text: "Throat fuck", next: "throat_fuck" },
-          { text: "Bareback", next: "bareback" },
-          { text: "Cumshots", next: "cumshots" },
-        ]
-      },
-      public_fun: {
-        question: "What kind of public fun turns you on the most?",
-        answers: [
-          { text: "Nature", next: "nature" },
-          { text: "Crowds", next: "crowds" },
-          { text: "Public transport", next: "public_transport" },
-          { text: "Beaches", next: "beaches" }
-        ]
-      },
-      throat_fuck: {
-        question: "What aspect of throat fucking excites you?",
-        answers: [
-          { text: "Gagging sounds", next: "preferences" },
-          { text: "Deepthroat", next: "preferences" },
-          { text: "Face fucking", next: "preferences" },
-          { text: "Throat bulge", next: "preferences" }
-        ]
-      },
-      bareback: {
-        question: "What's your favorite part of bareback action?",
-        answers: [
-          { text: "Raw feeling", next: "preferences" },
-          { text: "Creampies", next: "preferences" },
-          { text: "Breeding", next: "preferences" },
-          { text: "Seed swapping", next: "preferences" }
-        ]
-      },
-      cumshots: {
-        question: "Where do you prefer to see cumshots?",
-        answers: [
-          { text: "Face", next: "preferences" },
-          { text: "Chest", next: "preferences" },
-          { text: "Ass", next: "preferences" },
-          { text: "Mouth", next: "preferences" }
-        ]
-      },
-      nature: {
-        question: "What natural setting gets you most excited?",
-        answers: [
-          { text: "Forests", next: "preferences" },
-          { text: "Mountains", next: "preferences" },
-          { text: "Rivers/Lakes", next: "preferences" },
-          { text: "Fields", next: "preferences" }
-        ]
-      },
-      crowds: {
-        question: "What crowded place turns you on the most?",
-        answers: [
-          { text: "Clubs", next: "preferences" },
-          { text: "Beaches", next: "preferences" },
-          { text: "Parks", next: "preferences" },
-          { text: "Sporting events", next: "preferences" }
-        ]
-      },
-      public_transport: {
-        question: "Which form of public transport excites you most?",
-        answers: [
-          { text: "Bus", next: "preferences" },
-          { text: "Train", next: "preferences" },
-          { text: "Subway", next: "preferences" },
-          { text: "Airplane", next: "preferences" }
-        ]
-      },
-      beaches: {
-        question: "What's your favorite beach activity?",
-        answers: [
-          { text: "Sunbathing nude", next: "preferences" },
-          { text: "Skinny dipping", next: "preferences" },
-          { text: "Cruising", next: "preferences" },
-          { text: "Beach sex", next: "preferences" }
-        ]
-      },
-      preferences: {
-        question: "What's your preferred video length?",
-        answers: [
-          { text: "Short clips (1-3 mins)", next: "frequency" },
-          { text: "Medium (5-10 mins)", next: "frequency" },
-          { text: "Long (15+ mins)", next: "frequency" },
-          { text: "Full scenes (30+ mins)", next: "frequency" }
-        ]
-      },
-      frequency: {
-        question: "How often do you use X?",
-        answers: [
-          { text: "Daily", next: "platforms" },
-          { text: "A few times a week", next: "platforms" },
-          { text: "Weekly", next: "platforms" },
-          { text: "Less often", next: "platforms" }
-        ]
-      },
-      platforms: {
-        question: "Where do you prefer to watch content?",
-        answers: [
-          { text: "OnlyFans", next: "end" },
-          { text: "JustForFans", next: "end" },
-          { text: "Twitter/X", next: "end" },
-          { text: "Tube sites", next: "end" }
-        ]
-      },
-      end: {
-        question: "Thanks for your input! It helps me create better content for you. Feel free to explore my profiles for more hot action!",
-        answers: []
-      }
-    };
-
-    function showChatPreview() {
-      if (!isChatOpen) {
-        setTimeout(() => {
-          chatPreview.style.display = 'block';
-        }, 2000);
-      }
-    }
-
-    function toggleChat() {
-      if (isChatOpen) {
-        chatbox.style.display = 'none';
-        isChatOpen = false;
-      } else {
-        chatbox.style.display = 'flex';
-        isChatOpen = true;
-        chatPreview.style.display = 'none';
-        if (messages.children.length === 0) {
-          displayQuestion('start');
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="2" fill="none"/>
+    </symbol>
+  </svg>
+  <div class="wrap">
+    <header>
+      <div class="identity micro">
+        <svg width="37" height="26" viewBox="0 0 44 30" aria-hidden="true">
+          <path fill="#ff762f" fill-rule="evenodd" d="M0 15Q22-13 44 15Q22 43 0 15ZM6 15Q22-4 38 15Q22 34 6 15Z"/>
+          <circle cx="22" cy="15" r="8" fill="#ff762f"/><circle cx="22" cy="15" r="3.6"/><circle cx="25" cy="12" r="1.8" fill="#fff"/>
+        </svg>
+        Toolbinge.com
+      </div>
+      <button class="share" type="button" hidden>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 15V2m-5 5 5-5 5 5M5 12H3v9h18v-9h-2"/>
+        </svg>Share
+      </button>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div class="portrait" aria-hidden="true"><img src="chat-icon.png" width="407" height="404" alt="" fetchpriority="high"></div>
+        <div class="eyebrow micro">Official links &nbsp;/&nbsp; 18+ only</div>
+        <h1 id="title"><span class="sr">Toolbinge</span>
+          <svg viewBox="0 0 517 94" fill="currentColor" aria-hidden="true">
+            <g transform="translate(14 2) skewX(-8)" fill-rule="evenodd">
+              <path d="M0 0h51v18H36v72H15V18H0Z"/>
+              <path id="o" d="M52 18Q52 0 70 0h17q18 0 18 18v54q0 18-18 18H70q-18 0-18-18Zm21 3v48q0 5 5.5 5t5.5-5V21q0-5-5.5-5T73 21"/>
+              <use href="#o" x="58"/>
+              <path d="M169 0h21v72h22v18h-43ZM217 0h34q18 0 18 17v12q0 12-10 14 11 3 11 15v15q0 17-18 17h-35Zm21 16v19h5q5 0 5-5v-9q0-5-5-5Zm0 35v23h5q6 0 6-6V57q0-6-6-6Z"/>
+              <path d="M276 0h21v90h-21Zm27 0h20l15 42V0h19v90h-20l-15-42v42h-19ZM363 18q0-18 18-18h18q18 0 18 18v14h-21V21q0-5-6-5t-6 5v48q0 5 6 5t6-5V56h-7V40h28v50h-14l-2-6q-5 6-15 6h-5q-18 0-18-18ZM423 0h47v18h-26v17h23v17h-23v20h26v18h-47Z"/>
+              <path fill="#ff762f" d="M478 69h22v21h-22Z"/>
+            </g>
+          </svg>
+        </h1>
+        <p class="intro">I’m a gay creator with a thing for the outdoors. Follow me for previews or join me behind the scenes.</p>
+      </section>
+      <nav aria-label="Official Toolbinge profiles">
+        <a class="destination" data-platform="x" href="https://x.com/Toolbinge" target="_blank" rel="noopener">
+          <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true" fill="white"><path d="M18.9 2H22l-7.4 8.5L23.3 22h-6.8l-5.4-7.1L4.8 22H1.6l8-9.1L1.2 2h7l4.9 6.5Zm-1.2 18h1.9L7.2 3.9h-2Z" fill-rule="evenodd"/></svg></span>
+          <span><strong class="name">X</strong><span class="description">Free previews and updates from @Toolbinge</span></span>
+          <span class="action"><span>Follow on X</span><svg width="22" height="22" aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+        <a class="destination" data-platform="onlyfans" href="https://onlyfans.com/toolbinge" target="_blank" rel="noopener">
+          <span class="logo of"><img src="OF.png" alt=""></span>
+          <span><strong class="name">OnlyFans</strong><span class="description">Personal posts and behind-the-scenes clips</span></span>
+          <span class="action"><span>Visit OnlyFans</span><svg width="22" height="22" aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+        <a class="destination" data-platform="justforfans" href="https://justfor.fans/Toolbinge" target="_blank" rel="noopener">
+          <span class="logo jff"><img src="JFF.jpg" alt=""></span>
+          <span><strong class="name">JustForFans</strong><span class="description">My outdoor and exhibition collection</span></span>
+          <span class="action"><span>Visit JustForFans</span><svg width="22" height="22" aria-hidden="true"><use href="#arrow"/></svg></span>
+        </a>
+      </nav>
+      <section class="questions" aria-label="Membership questions">
+        <details>
+          <summary>Which membership should I choose?</summary>
+          <p>Choose <a href="https://onlyfans.com/toolbinge" target="_blank" rel="noopener" data-platform="onlyfans">OnlyFans</a> if you’re here for the personal side of my work. <a href="https://justfor.fans/Toolbinge" target="_blank" rel="noopener" data-platform="justforfans">JustForFans</a> focuses more on my exhibition videos. They’re separate subscriptions. Open either profile to check the current price and what’s included before you join.</p>
+        </details>
+        <details>
+          <summary>Where can I follow Toolbinge for free?</summary>
+          <p>My X handle is <a href="https://x.com/Toolbinge" target="_blank" rel="noopener" data-platform="x">@Toolbinge</a>. You can follow me there for previews without a paid membership. Bookmark this page to find my official accounts again.</p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <span>© Toolbinge &nbsp;·&nbsp; Adults 18+ only</span>
+      <a data-platform="instagram" href="https://www.instagram.com/xtoolbingex" target="_blank" rel="noopener">
+        <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.5"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/>
+        </svg>Instagram
+      </a>
+    </footer>
+  </div>
+  <div id="notice" role="status"></div>
+  <script>
+    const shareButton = document.querySelector('.share');
+    const notice = document.querySelector('#notice');
+    const siteUrl = document.querySelector('link[rel="canonical"]').href;
+    let dismissNotice;
+    shareButton.hidden = false;
+    shareButton.addEventListener('click', async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({title: 'Toolbinge · Official links (18+)', url: siteUrl});
+          return;
+        } catch (error) {
+          if (error.name === 'AbortError') return;
         }
       }
-    }
-
-    function displayQuestion(key) {
-      currentStep = key;
-      const step = conversationFlow[key];
-      addMessage('Toolbinge: ' + step.question, 'bot');
-
-      options.innerHTML = '';
-      step.answers.forEach(answer => {
-        const button = document.createElement('button');
-        button.innerText = answer.text;
-        button.onclick = (event) => {
-          event.stopPropagation();
-          selectAnswer(answer.next, answer.text);
-        };
-        options.appendChild(button);
-      });
-    }
-
-    async function selectAnswer(next, answer) {
-      addMessage('You: ' + answer, 'user');
-      userSelections.push({
-        question: conversationFlow[currentStep].question,
-        answer: answer
-      });
-
-      const questionKey = questionKeyMap[conversationFlow[currentStep].question];
-      const answerKey = answerKeyMap[answer];
-
       try {
-        const questionRef = ref(database, `/questions/${questionKey}/${answerKey}`);
-        const submissionRef = ref(database, `/submissions/${questionKey}`);
-
-        await set(questionRef, increment(1));
-        await set(submissionRef, increment(1));
-
-        console.log('Data updated successfully');
-
-        if (next === 'end') {
-          const totalRef = ref(database, '/submissions/total');
-          await set(totalRef, increment(1));
-          console.log('Total submissions incremented');
-          console.log(JSON.stringify(userSelections));
-        }
-      } catch (error) {
-        console.error('Error updating data:', error);
+        await navigator.clipboard.writeText(siteUrl);
+        notice.textContent = 'Link copied';
+        clearTimeout(dismissNotice);
+        dismissNotice = setTimeout(() => { notice.textContent = ''; }, 2400);
+      } catch {
+        window.prompt('Copy this link', siteUrl);
       }
+    });
 
-      displayQuestion(next);
-    }
-
-    function addMessage(message, sender) {
-      const messageElement = document.createElement('div');
-      messageElement.innerText = message;
-      messageElement.className = sender + '-message';
-      messages.appendChild(messageElement);
-      messages.scrollTop = messages.scrollHeight;
-    }
-
-    function sendGAEvent(category, action) {
-      if (typeof gtag === 'function') {
-        gtag('event', action, {
-          'event_category': category,
-          'event_label': window.location.href
+    // Keep previews and local tests out of production analytics.
+    if (['toolbinge.com', 'www.toolbinge.com'].includes(location.hostname) &&
+        !navigator.globalPrivacyControl && navigator.doNotTrack !== '1') {
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { window.dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-GSMY04W1Z4', {
+        allow_google_signals: false, allow_ad_personalization_signals: false
+      });
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-GSMY04W1Z4';
+      document.head.append(tag);
+      for (const link of document.querySelectorAll('[data-platform]')) {
+        link.addEventListener('click', () => {
+          gtag('event', 'profile_click', {
+            platform: link.dataset.platform,
+            placement: link.closest('nav') ? 'main' : link.closest('details') ? 'faq' : 'footer'
+          });
         });
       }
     }
-
-    chatBubble.addEventListener('click', function(event) {
-      event.stopPropagation();
-      toggleChat();
-
-      // Check if the chat has been opened for the first time
-      if (!isChatOpened) {
-        isChatOpened = true;
-        sendGAEvent('chatbot', 'open');
-      }
-    });
-
-    document.addEventListener('click', function(event) {
-      if (isChatOpen && !chatbox.contains(event.target) && event.target !== chatBubble) {
-        toggleChat();
-      }
-    });
-
-    chatbox.addEventListener('click', function(event) {
-      event.stopPropagation();
-    });
-
-    // Start the chat preview when the page loads
-    showChatPreview();
-  });
-</script><script type="module">
-	  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-app.js";
-	  import { getDatabase, ref, set, increment } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-database.js";
-	  import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-analytics.js";
-
-	  const firebaseConfig = {
-		apiKey: "AIzaSyDqxLlCOORTmcxCdKtou4zKJudQRs8zTZg",
-		authDomain: "toolbinge-log.firebaseapp.com",
-		projectId: "toolbinge-log",
-		storageBucket: "toolbinge-log.appspot.com",
-		messagingSenderId: "850284736934",
-		appId: "1:850284736934:web:1615930d17979b23c39f67",
-		measurementId: "G-KBX7C0XS8E"
-	  };
-
-	  // Initialize Firebase
-	  const app = initializeApp(firebaseConfig);
-	  const analytics = getAnalytics(app);
-	  const database = getDatabase(app);
-
-	  document.addEventListener('DOMContentLoaded', function() {
-		const chatBubble = document.getElementById('chatBubble');
-		const chatPreview = document.getElementById('chatPreview');
-		const chatbox = document.getElementById('chatbox');
-		const messages = document.getElementById('messages');
-		const options = document.getElementById('options');
-		let currentStep = 'start';
-		let userSelections = [];
-		let isChatOpen = false;
-
-		const questionKeyMap = {
-		  "What type of content makes you cum the hardest?": "What_type_of_content_makes_you_cum_the_hardest",
-		  "What kind of public fun turns you on the most?": "What_kind_of_public_fun_turns_you_on_the_most",
-		  "What aspect of throat fucking excites you?": "What_aspect_of_throat_fucking_excites_you",
-		  "What's your favorite part of bareback action?": "What's_your_favorite_part_of_bareback_action",
-		  "Where do you prefer to see cumshots?": "Where_do_you_prefer_to_see_cumshots",
-		  "What natural setting gets you most excited?": "What_natural_setting_gets_you_most_excited",
-		  "What crowded place turns you on the most?": "What_crowded_place_turns_you_on_the_most",
-		  "Which form of public transport excites you most?": "Which_form_of_public_transport_excites_you_most",
-		  "What's your favorite beach activity?": "What's_your_favorite_beach_activity",
-		  "What's your preferred video length?": "What's_your_preferred_video_length",
-		  "How often do you use X?": "How_often_do_you_use_X",
-		  "Where do you prefer to watch content?": "Where_do_you_prefer_to_watch_content"
-		};
-
-		const answerKeyMap = {
-		  "Public fun": "Public_fun",
-		  "Throat fuck": "Throat_fuck",
-		  "Bareback": "Bareback",
-		  "Cumshots": "Cumshots",
-		  "Nature": "Nature",
-		  "Crowds": "Crowds",
-		  "Public transport": "Public_transport",
-		  "Beaches": "Beaches",
-		  "Gagging sounds": "Gagging_sounds",
-		  "Deepthroat": "Deepthroat",
-		  "Face fucking": "Face_fucking",
-		  "Throat bulge": "Throat_bulge",
-		  "Raw feeling": "Raw_feeling",
-		  "Creampies": "Creampies",
-		  "Breeding": "Breeding",
-		  "Seed swapping": "Seed_swapping",
-		  "Face": "Face",
-		  "Chest": "Chest",
-		  "Ass": "Ass",
-		  "Mouth": "Mouth",
-		  "Forests": "Forests",
-		  "Mountains": "Mountains",
-		  "Rivers/Lakes": "Rivers_Lakes",
-		  "Fields": "Fields",
-		  "Clubs": "Clubs",
-		  "Parks": "Parks",
-		  "Sporting events": "Sporting_events",
-		  "Bus": "Bus",
-		  "Train": "Train",
-		  "Subway": "Subway",
-		  "Airplane": "Airplane",
-		  "Sunbathing nude": "Sunbathing_nude",
-		  "Skinny dipping": "Skinny_dipping",
-		  "Cruising": "Cruising",
-		  "Beach sex": "Beach_sex",
-		  "Short clips (1-3 mins)": "Short_clips_1_3_mins",
-		  "Medium (5-10 mins)": "Medium_5_10_mins",
-		  "Long (15+ mins)": "Long_15_mins",
-		  "Full scenes (30+ mins)": "Full_scenes_30_mins",
-		  "Daily": "Daily",
-		  "A few times a week": "A_few_times_a_week",
-		  "Weekly": "Weekly",
-		  "Less often": "Less_often",
-		  "OnlyFans": "OnlyFans",
-		  "JustForFans": "JustForFans",
-		  "Twitter/X": "Twitter_X",
-		  "Tube sites": "Tube_sites"
-		};
-
-		const conversationFlow = {
-		  start: {
-			question: "What type of content makes you cum the hardest?",
-			answers: [
-			  { text: "Public fun", next: "public_fun" },
-			  { text: "Throat fuck", next: "throat_fuck" },
-			  { text: "Bareback", next: "bareback" },
-			  { text: "Cumshots", next: "cumshots" },
-			]
-		  },
-		  public_fun: {
-			question: "What kind of public fun turns you on the most?",
-			answers: [
-			  { text: "Nature", next: "nature" },
-			  { text: "Crowds", next: "crowds" },
-			  { text: "Public transport", next: "public_transport" },
-			  { text: "Beaches", next: "beaches" }
-			]
-		  },
-		  throat_fuck: {
-			question: "What aspect of throat fucking excites you?",
-			answers: [
-			  { text: "Gagging sounds", next: "preferences" },
-			  { text: "Deepthroat", next: "preferences" },
-			  { text: "Face fucking", next: "preferences" },
-			  { text: "Throat bulge", next: "preferences" }
-			]
-		  },
-		  bareback: {
-			question: "What's your favorite part of bareback action?",
-			answers: [
-			  { text: "Raw feeling", next: "preferences" },
-			  { text: "Creampies", next: "preferences" },
-			  { text: "Breeding", next: "preferences" },
-			  { text: "Seed swapping", next: "preferences" }
-			]
-		  },
-		  cumshots: {
-			question: "Where do you prefer to see cumshots?",
-			answers: [
-			  { text: "Face", next: "preferences" },
-			  { text: "Chest", next: "preferences" },
-			  { text: "Ass", next: "preferences" },
-			  { text: "Mouth", next: "preferences" }
-			]
-		  },
-		  nature: {
-			question: "What natural setting gets you most excited?",
-			answers: [
-			  { text: "Forests", next: "preferences" },
-			  { text: "Mountains", next: "preferences" },
-			  { text: "Rivers/Lakes", next: "preferences" },
-			  { text: "Fields", next: "preferences" }
-			]
-		  },
-		  crowds: {
-			question: "What crowded place turns you on the most?",
-			answers: [
-			  { text: "Clubs", next: "preferences" },
-			  { text: "Beaches", next: "preferences" },
-			  { text: "Parks", next: "preferences" },
-			  { text: "Sporting events", next: "preferences" }
-			]
-		  },
-		  public_transport: {
-			question: "Which form of public transport excites you most?",
-			answers: [
-			  { text: "Bus", next: "preferences" },
-			  { text: "Train", next: "preferences" },
-			  { text: "Subway", next: "preferences" },
-			  { text: "Airplane", next: "preferences" }
-			]
-		  },
-		  beaches: {
-			question: "What's your favorite beach activity?",
-			answers: [
-			  { text: "Sunbathing nude", next: "preferences" },
-			  { text: "Skinny dipping", next: "preferences" },
-			  { text: "Cruising", next: "preferences" },
-			  { text: "Beach sex", next: "preferences" }
-			]
-		  },
-		  preferences: {
-			question: "What's your preferred video length?",
-			answers: [
-			  { text: "Short clips (1-3 mins)", next: "frequency" },
-			  { text: "Medium (5-10 mins)", next: "frequency" },
-			  { text: "Long (15+ mins)", next: "frequency" },
-			  { text: "Full scenes (30+ mins)", next: "frequency" }
-			]
-		  },
-		  frequency: {
-			question: "How often do you use X?",
-			answers: [
-			  { text: "Daily", next: "platforms" },
-			  { text: "A few times a week", next: "platforms" },
-			  { text: "Weekly", next: "platforms" },
-			  { text: "Less often", next: "platforms" }
-			]
-		  },
-		  platforms: {
-			question: "Where do you prefer to watch content?",
-			answers: [
-			  { text: "OnlyFans", next: "end" },
-			  { text: "JustForFans", next: "end" },
-			  { text: "Twitter/X", next: "end" },
-			  { text: "Tube sites", next: "end" }
-			]
-		  },
-		  end: {
-			question: "Thanks for your input! It helps me create better content for you. Feel free to explore my profiles for more hot action!",
-			answers: []
-		  }
-		};
-
-		function showChatPreview() {
-		  if (!isChatOpen) {
-			setTimeout(() => {
-			  chatPreview.style.display = 'block';
-			}, 2000);
-		  }
-		}
-
-		function toggleChat() {
-		  if (isChatOpen) {
-			chatbox.style.display = 'none';
-			isChatOpen = false;
-		  } else {
-			chatbox.style.display = 'flex';
-			isChatOpen = true;
-			chatPreview.style.display = 'none';
-			if (messages.children.length === 0) {
-			  displayQuestion('start');
-			}
-		  }
-		}
-
-		function displayQuestion(key) {
-		  currentStep = key;
-		  const step = conversationFlow[key];
-		  addMessage('Toolbinge: ' + step.question, 'bot');
-
-		  options.innerHTML = '';
-		  step.answers.forEach(answer => {
-			const button = document.createElement('button');
-			button.innerText = answer.text;
-			button.onclick = (event) => {
-			  event.stopPropagation();
-			  selectAnswer(answer.next, answer.text);
-			};
-			options.appendChild(button);
-		  });
-		}
-
-		async function selectAnswer(next, answer) {
-		  addMessage('You: ' + answer, 'user');
-		  userSelections.push({
-			question: conversationFlow[currentStep].question,
-			answer: answer
-		  });
-
-		  const questionKey = questionKeyMap[conversationFlow[currentStep].question];
-		  const answerKey = answerKeyMap[answer];
-
-		  try {
-			const questionRef = ref(database, `/questions/${questionKey}/${answerKey}`);
-			const submissionRef = ref(database, `/submissions/${questionKey}`);
-
-			await set(questionRef, increment(1));
-			await set(submissionRef, increment(1));
-
-			console.log('Data updated successfully');
-
-			if (next === 'end') {
-			  const totalRef = ref(database, '/submissions/total');
-			  await set(totalRef, increment(1));
-			  console.log('Total submissions incremented');
-			  console.log(JSON.stringify(userSelections));
-			}
-		  } catch (error) {
-			console.error('Error updating data:', error);
-		  }
-
-		  displayQuestion(next);
-		}
-
-		function addMessage(message, sender) {
-		  const messageElement = document.createElement('div');
-		  messageElement.innerText = message;
-		  messageElement.className = sender + '-message';
-		  messages.appendChild(messageElement);
-		  messages.scrollTop = messages.scrollHeight;
-		}
-
-		// Event listeners
-		chatBubble.addEventListener('click', function(event) {
-		  event.stopPropagation();
-		  toggleChat();
-		});
-
-		document.addEventListener('click', function(event) {
-		  if (isChatOpen && !chatbox.contains(event.target) && event.target !== chatBubble) {
-			toggleChat();
-		  }
-		});
-
-		chatbox.addEventListener('click', function(event) {
-		  event.stopPropagation();
-		});
-
-		// Start the chat preview when the page loads
-		showChatPreview();
-	  });
-	</script>
-
-<script src="https://cdn.jsdelivr.net/npm/share-buttons/dist/share-buttons.js"></script>
-	<script>
-	  document.addEventListener('DOMContentLoaded', function() {
-		var shareButton = document.getElementById('shareButton');
-		var shareModal = document.createElement('div');
-		shareModal.className = 'share-modal';
-		shareModal.innerHTML = `
-		  <div class="share-modal-content">
-			<span class="close">&times;</span>
-			<h2 style="color: #be5900;">Share Toolbinge</h2>
-			<button class="share-option" data-share="facebook">Share on Facebook</button>
-			<button class="share-option" data-share="twitter">Share on Twitter</button>
-			<button class="share-option" data-share="linkedin">Share on LinkedIn</button>
-			<button class="share-option" data-share="whatsapp">Share on WhatsApp</button>
-			<button class="share-option" data-share="messenger">Share on Messenger</button>
-			<button class="share-option" data-share="snapchat">Share on Snapchat</button>
-			<button class="share-option" data-share="email">Share via Email</button>
-		  </div>
-		`;
-		document.body.appendChild(shareModal);
-
-		shareButton.addEventListener('click', function() {
-		  shareModal.style.display = 'block';
-		});
-
-		shareModal.querySelector('.close').addEventListener('click', function() {
-		  shareModal.style.display = 'none';
-		});
-
-		window.addEventListener('click', function(event) {
-		  if (event.target == shareModal) {
-			shareModal.style.display = 'none';
-		  }
-		});
-
-		var shareOptions = shareModal.querySelectorAll('.share-option');
-		shareOptions.forEach(function(option) {
-		  option.addEventListener('click', function() {
-			var platform = this.getAttribute('data-share');
-			var url = encodeURIComponent(window.location.href);
-			var text = encodeURIComponent("Check out Toolbinge!");
-			var shareUrl;
-
-			switch(platform) {
-			  case 'facebook':
-				shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
-				break;
-			  case 'twitter':
-				shareUrl = `https://twitter.com/intent/tweet?url=${url}&text=${text}`;
-				break;
-			  case 'linkedin':
-				shareUrl = `https://www.linkedin.com/shareArticle?mini=true&url=${url}&title=${text}`;
-				break;
-			  case 'whatsapp':
-				shareUrl = `https://wa.me/?text=${text} ${url}`;
-				break;
-			  case 'messenger':
-				shareUrl = `https://www.facebook.com/dialog/send?link=${url}&app_id=YOUR_FACEBOOK_APP_ID&redirect_uri=${url}`;
-				break;
-			  case 'snapchat':
-				shareUrl = `https://snapchat.com/scan?attachmentUrl=${url}`;
-				break;
-			  case 'email':
-				shareUrl = `mailto:?subject=${text}&body=${url}`;
-				break;
-			}
-
-			window.open(shareUrl, '_blank');
-			shareModal.style.display = 'none';
-		  });
-		});
-	  });
-	</script>
-
-
-
-
-    <script src="https://cdn.jsdelivr.net/npm/share-buttons/dist/share-buttons.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            var shareButton = document.getElementById('shareButton');
-            var shareModal = document.createElement('div');
-            shareModal.className = 'share-modal';
-            shareModal.innerHTML = `
-                <div class="share-modal-content">
-                    <span class="close">&times;</span>
-                    <h2 style="color: #be5900;">Share Toolbinge</h2>
-                    <button class="share-option" data-share="facebook">Share on Facebook</button>
-                    <button class="share-option" data-share="twitter">Share on Twitter</button>
-                    <button class="share-option" data-share="linkedin">Share on LinkedIn</button>
-                    <button class="share-option" data-share="whatsapp">Share on WhatsApp</button>
-                    <button class="share-option" data-share="messenger">Share on Messenger</button>
-                    <button class="share-option" data-share="snapchat">Share on Snapchat</button>
-                    <button class="share-option" data-share="email">Share via Email</button>
-                </div>
-            `;
-            document.body.appendChild(shareModal);
-
-            shareButton.addEventListener('click', function() {
-                shareModal.style.display = 'block';
-            });
-
-            shareModal.querySelector('.close').addEventListener('click', function() {
-                shareModal.style.display = 'none';
-            });
-
-            window.addEventListener('click', function(event) {
-                if (event.target == shareModal) {
-                    shareModal.style.display = 'none';
-                }
-            });
-
-            var shareOptions = shareModal.querySelectorAll('.share-option');
-            shareOptions.forEach(function(option) {
-                option.addEventListener('click', function() {
-                    var platform = this.getAttribute('data-share');
-                    var url = encodeURIComponent(window.location.href);
-                    var text = encodeURIComponent("Check out Toolbinge!");
-                    var shareUrl;
-
-                    switch(platform) {
-                        case 'facebook':
-                            shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
-                            break;
-                        case 'twitter':
-                            shareUrl = `https://twitter.com/intent/tweet?url=${url}&text=${text}`;
-                            break;
-                        case 'linkedin':
-                            shareUrl = `https://www.linkedin.com/shareArticle?mini=true&url=${url}&title=${text}`;
-                            break;
-                        case 'whatsapp':
-                            shareUrl = `https://wa.me/?text=${text} ${url}`;
-                            break;
-                        case 'messenger':
-                            shareUrl = `https://www.facebook.com/dialog/send?link=${url}&app_id=YOUR_FACEBOOK_APP_ID&redirect_uri=${url}`;
-                            break;
-                        case 'snapchat':
-                            shareUrl = `https://snapchat.com/scan?attachmentUrl=${url}`;
-                            break;
-                        case 'email':
-                            shareUrl = `mailto:?subject=${text}&body=${url}`;
-                            break;
-                    }
-
-                    window.open(shareUrl, '_blank');
-                    shareModal.style.display = 'none';
-                });
-            });
-        });
-    </script>
+  </script>
 </body>
-</html>                 
-
+</html>
